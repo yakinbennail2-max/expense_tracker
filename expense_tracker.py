@@ -37,9 +37,10 @@ def delete_expense():
 
 expenses = []
 
+
 while True:
 
-    print("\n=== Expense Tracker ===")
+    print("\n===== PERSONAL BUDGET MANAGER =====")
     print("1. Add Expense")
     print("2. View Expenses")
     print("3. Total Expenses")
