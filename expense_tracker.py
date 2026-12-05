@@ -12,10 +12,8 @@ def show_average():
     average = total / len(expenses)
 
     print("Average =", average)
- 
 
 
- 
 def delete_expense():
 
     if not expenses:
@@ -43,21 +41,13 @@ expenses = []
 
 while True:
 
-    print("\n=== Expense Tracker ===")
-
-
-while True:
-
-    print("\n===== PERSONAL BUDGET MANAGER =====")
- 
+    print("\n===== SMART PERSONAL EXPENSE TRACKER =====")
     print("1. Add Expense")
     print("2. View Expenses")
     print("3. Total Expenses")
     print("4. Exit")
-    print("5. Show Average")
-    print("6. Delete Expense")
-    print("7. Show Average")
-
+    print("5. Delete Expense")
+    print("6. Show Average")
 
     choice = input("Enter your choice: ")
 
@@ -92,12 +82,10 @@ while True:
         print("Total =", total)
 
     elif choice == "4":
-         break
+        break
     elif choice == "5":
-        show_average()
-
-    elif choice == "6":
         delete_expense()
+    elif choice == "6":
+        show_average()
     else:
-        print("Invalid choice")
-
+        print("Invalid choice .")
